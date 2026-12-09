@@ -8,7 +8,7 @@ APIs REST • Arquitetura Back-End • Segurança • Banco de Dados
 <a href="https://www.linkedin.com/in/andre-oliveira-09032424a/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="mailto:furianomal@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail"/></a>
 
-</div>---
+</div>
 
 👨‍💻 Sobre mim
 
@@ -22,13 +22,13 @@ Busco uma oportunidade profissional para aplicar meus conhecimentos, colaborar c
 
 📍 Rio de Janeiro — Brasil
 
----
+
 
 ⚙️ Stack tecnológica
 
 Back-End principal
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven" alt="Java, Spring e Maven"/>- Java 17+
+<img src="https://skillicons.dev/icons?i=java,spring,maven" alt="Java, Spring e Maven"/> Java 17+
 - Spring Boot
 - Spring Security
 - Spring Data JPA
@@ -41,7 +41,7 @@ Back-End principal
 
 Banco de dados
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL e SQLite"/>- PostgreSQL
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL e SQLite"/> PostgreSQL
 - MySQL
 - SQLite
 - Modelagem e persistência de dados
@@ -55,7 +55,7 @@ Desenvolvimento complementar
 
 Salesforce CRM
 
-<img src="https://img.shields.io/badge/Salesforce-CRM-00A1E0?style=for-the-badge&logo=salesforce" alt="Salesforce CRM"/>- Apex
+<img src="https://img.shields.io/badge/Salesforce-CRM-00A1E0?style=for-the-badge&logo=salesforce" alt="Salesforce CRM"/> Apex
 - Lightning Web Components (LWC)
 - SOQL
 - Desenvolvimento de componentes CRM
@@ -63,7 +63,7 @@ Salesforce CRM
 
 Ferramentas e qualidade
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea" alt="Git, GitHub, Docker, VS Code e IntelliJ IDEA"/>- Git e GitHub
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea" alt="Git, GitHub, Docker, VS Code e IntelliJ IDEA"/> Git e GitHub
 - Docker
 - JUnit
 - Mockito
@@ -72,7 +72,7 @@ Ferramentas e qualidade
 - Controle de versão
 - Documentação técnica
 
----
+
 
 🚀 Projetos em destaque
 
@@ -124,7 +124,7 @@ Projeto de portfólio voltado ao desenvolvimento Salesforce.
 
 🔗 "Acessar projeto CRM Professional" (https://github.com/Furianoo/CRM_Professional)
 
----
+
 
 🧠 Boas práticas que estudo e aplico
 
@@ -137,7 +137,7 @@ Projeto de portfólio voltado ao desenvolvimento Salesforce.
 - Versionamento de banco de dados.
 - Documentação de APIs.
 
----
+
 
 🎯 Objetivo profissional
 
@@ -147,7 +147,7 @@ Tenho interesse em participar de projetos que envolvam desenvolvimento de APIs, 
 
 Também estou aberto a projetos freelance compatíveis com minhas competências.
 
----
+
 
 📬 Vamos nos conectar?
 
