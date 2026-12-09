@@ -155,7 +155,7 @@ Também estou aberto a projetos freelance compatíveis com minhas competências.
 <a href="https://www.linkedin.com/in/andre-oliveira-09032424a/"><img src="https://img.shields.io/badge/LinkedIn-André%20Oliveira-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="mailto:furianomal@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail"/></a>
 
-</div>---
+</div>
 
 <div align="center">Evolução contínua. Código organizado. Soluções reais.
 
