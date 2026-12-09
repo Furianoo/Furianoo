@@ -1,220 +1,162 @@
+<div align="center">ANDRÉ AZEVEDO DE OLIVEIRA
 
-# 🚀 André Azevedo de Oliveira
+Desenvolvedor Back-End | Java & Spring Boot
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=850&lines=Backend+Developer;Java+%7C+Spring+Boot;Python+%7C+Django;Salesforce+CRM+%7C+Apex+%7C+LWC" alt="Apresentação animada"/>
-</p>
+APIs REST • Arquitetura Back-End • Segurança • Banco de Dados
 
-<p align="center">
-  <strong>BACK-END DEVELOPMENT • API ENGINEERING • CRM SOLUTIONS</strong>
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Java+%7C+Spring+Boot;Construindo+APIs+REST;Python+%7C+Django;Salesforce+CRM+%7C+Apex+%7C+LWC" alt="Java, Spring Boot, APIs REST, Python e Salesforce"/><a href="https://github.com/Furianoo"><img src="https://img.shields.io/badge/GitHub-Furianoo-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://www.linkedin.com/in/andre-oliveira-09032424a/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="mailto:furianomal@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail"/></a>
 
-<p align="center">
-  <a href="https://github.com/Furianoo">
-    <img src="https://img.shields.io/badge/GitHub-Furianoo-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Rio%20de%20Janeiro-00FFFF?style=for-the-badge&logo=googlemaps&logoColor=black"/>
-</p>
+</div>---
 
----
+👨‍💻 Sobre mim
 
-## 👨‍💻 Sobre mim
+Sou André Azevedo de Oliveira, desenvolvedor Back-End em formação, com foco no ecossistema Java e Spring Boot.
 
-Olá! Sou **André Azevedo de Oliveira**, desenvolvedor com foco em Back-End, construção de APIs REST, desenvolvimento de sistemas e soluções CRM.
+Tenho direcionado meus estudos à construção de APIs REST, segurança de aplicações, persistência de dados, arquitetura em camadas e testes automatizados.
 
-Meu principal direcionamento técnico é o ecossistema **Java e Spring Boot**, complementado pelo desenvolvimento com **Python e Django** e pela plataforma **Salesforce CRM**.
+Também desenvolvo projetos utilizando Python e Django e estou ampliando meus conhecimentos na plataforma Salesforce, com Apex e Lightning Web Components.
 
-Nos meus projetos de portfólio, busco aplicar:
+Busco uma oportunidade profissional para aplicar meus conhecimentos, colaborar com equipes de tecnologia e continuar evoluindo como desenvolvedor.
 
-- Arquitetura de software e organização de código.
-- APIs REST e integração entre sistemas.
-- Segurança, autenticação e autorização.
-- Modelagem e persistência de dados.
-- Testes automatizados.
-- Boas práticas de desenvolvimento.
-
-Meu objetivo é transformar conhecimento técnico em soluções funcionais, organizadas e úteis para problemas reais.
+📍 Rio de Janeiro — Brasil
 
 ---
 
-## ⚡ Especialidades técnicas
+⚙️ Stack tecnológica
 
-### ☕ Java & Spring Boot
+Back-End principal
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven" />
-
-- Java 17+
+<img src="https://skillicons.dev/icons?i=java,spring,maven" alt="Java, Spring e Maven"/>- Java 17+
 - Spring Boot
 - Spring Security
 - Spring Data JPA
 - Hibernate
 - APIs REST
 - JWT
-- Maven
 - Flyway
+- Maven
 - Swagger / OpenAPI
-- JUnit e Mockito
 
-### 🐍 Python & Django
+Banco de dados
 
-<img src="https://skillicons.dev/icons?i=python,django,flask" />
-
-- Python
-- Django
-- Flask
-- Django ORM
-- Desenvolvimento Web
-- Regras de negócio
-- Automação de processos
-- Integração com bancos de dados
-
-### ☁️ Salesforce CRM
-
-<p>
-  <img src="https://img.shields.io/badge/Salesforce-CRM-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apex-Development-1798C1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LWC-Lightning%20Web%20Components-00A1E0?style=for-the-badge"/>
-</p>
-
-- Salesforce Platform
-- Apex
-- Lightning Web Components (LWC)
-- SOQL
-- Salesforce Objects
-- Lightning Experience
-- Desenvolvimento de componentes personalizados
-- Gerenciamento de Leads
-- Automação de processos CRM
-
-### 🗄️ Banco de dados
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" />
-
-- PostgreSQL
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL e SQLite"/>- PostgreSQL
 - MySQL
 - SQLite
-- MongoDB
+- Modelagem e persistência de dados
 
-### 🛠️ Ferramentas e desenvolvimento
+Desenvolvimento complementar
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea,postman,linux" />
+<img src="https://skillicons.dev/icons?i=python,django" alt="Python e Django"/>- Python
+- Django
+- Regras de negócio
+- Desenvolvimento de sistemas
 
-- Git e GitHub
+Salesforce CRM
+
+<img src="https://img.shields.io/badge/Salesforce-CRM-00A1E0?style=for-the-badge&logo=salesforce" alt="Salesforce CRM"/>- Apex
+- Lightning Web Components (LWC)
+- SOQL
+- Desenvolvimento de componentes CRM
+- Testes automatizados
+
+Ferramentas e qualidade
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea" alt="Git, GitHub, Docker, VS Code e IntelliJ IDEA"/>- Git e GitHub
 - Docker
-- IntelliJ IDEA
-- Visual Studio Code
-- Postman
-- Maven
+- JUnit
+- Mockito
+- Jest
+- ESLint
 - Controle de versão
 - Documentação técnica
 
 ---
 
-## 🚀 Projetos em destaque
+🚀 Projetos em destaque
 
-### 🏦 BankCore — Sistema Bancário
+🏦 BankCore API
 
-**Java 21 | Spring Boot 3 | PostgreSQL**
+Java 21 | Spring Boot 3 | PostgreSQL
 
-Projeto de desenvolvimento Back-End com foco em organização arquitetural, persistência de dados, APIs e qualidade de código.
+API REST para simulação de operações bancárias.
 
-- Java 21 e Spring Boot.
-- PostgreSQL.
-- Flyway.
-- OpenAPI / Swagger.
-- JUnit e Mockito.
+- Autenticação e segurança com JWT.
+- Gerenciamento de usuários e contas.
+- Operações de depósito, saque e transferência.
+- Persistência com PostgreSQL.
+- Migrations com Flyway.
+- Testes automatizados com JUnit e Mockito.
+- Documentação OpenAPI.
 
-[📂 Consultar repositórios](https://github.com/Furianoo?tab=repositories)
+🔗 "Acessar projeto BankCore" (https://github.com/Furianoo/bankcore-api)
 
-### 💬 ForumHub — API REST
+💬 ForumHub API
 
-**Java 17 | Spring Boot 3 | Spring Security | JWT**
+Java 17 | Spring Boot 3 | MySQL
 
-Projeto de API REST com foco em autenticação, segurança e gerenciamento de informações.
+API REST para gerenciamento de tópicos e respostas.
 
-- APIs REST.
+- Cadastro e autenticação de usuários.
+- Proteção de rotas com JWT.
+- Operações CRUD.
 - Spring Security.
-- Autenticação JWT.
-- MySQL.
-- Flyway.
-- Swagger.
+- Persistência com MySQL.
+- Versionamento com Flyway.
+- Documentação Swagger.
 
-[📂 Consultar repositórios](https://github.com/Furianoo?tab=repositories)
+🔗 "Acessar projeto ForumHub" (https://github.com/Furianoo/forumhub)
 
-### ☁️ CRM Professional — Salesforce
+☁️ CRM Professional
 
-**Salesforce | Apex | Lightning Web Components**
+Salesforce | Apex | Lightning Web Components
 
-Projeto de portfólio para gerenciamento de Leads e desenvolvimento de componentes personalizados.
+Projeto de portfólio voltado ao desenvolvimento Salesforce.
 
+- Dashboard CRM.
 - Central de Leads.
-- Pesquisa e filtragem.
-- Criação e edição de registros.
-- Integração Apex e LWC.
-- Testes e documentação.
+- Central de Contas.
+- Integração entre LWC e Apex.
+- Consultas SOQL.
+- Segurança e controle de acesso.
+- Testes Jest e Apex.
 
-[📂 Consultar repositórios](https://github.com/Furianoo?tab=repositories)
+🔗 "Acessar projeto CRM Professional" (https://github.com/Furianoo/CRM_Professional)
 
-### 🐍 Sistema Mototáxi — Python & Django
+---
 
-**Python | Django | SQLite**
+🧠 Boas práticas que estudo e aplico
 
-Sistema de gerenciamento desenvolvido com foco em regras de negócio, controle de informações e persistência de dados.
-
-- Aplicação Django.
-- Banco de dados SQLite.
-- Organização de funcionalidades.
+- Princípios SOLID.
+- Separação de responsabilidades.
+- Arquitetura em camadas.
+- Clean Code.
+- Segurança e validação de dados.
 - Testes automatizados.
-
-[📂 Consultar repositórios](https://github.com/Furianoo?tab=repositories)
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Furianoo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Furianoo&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Furianoo&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+- Versionamento de banco de dados.
+- Documentação de APIs.
 
 ---
 
-## 🎯 Objetivos profissionais
+🎯 Objetivo profissional
 
-- Desenvolvedor Back-End Java / Spring Boot.
-- Desenvolvimento de APIs e aplicações empresariais.
-- Desenvolvimento com Python e Django.
-- Desenvolvimento e personalização Salesforce CRM.
-- Automação de processos e integração de sistemas.
+Busco oportunidades como Desenvolvedor Back-End Júnior ou Estágio, com foco em Java e Spring Boot.
 
-Aberto a oportunidades profissionais, projetos de desenvolvimento e trabalhos freelancer relacionados às minhas competências técnicas.
+Tenho interesse em participar de projetos que envolvam desenvolvimento de APIs, integração de sistemas, bancos de dados e soluções de software.
+
+Também estou aberto a projetos freelance compatíveis com minhas competências.
 
 ---
 
-## 📬 Contato
+📬 Vamos nos conectar?
 
-<p>
-  <a href="https://github.com/Furianoo">
-    <img src="https://img.shields.io/badge/GitHub-Furianoo-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/andre-oliveira-09032424a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:furianomal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+<div align="center"><a href="https://github.com/Furianoo"><img src="https://img.shields.io/badge/GitHub-Furianoo-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://www.linkedin.com/in/andre-oliveira-09032424a/"><img src="https://img.shields.io/badge/LinkedIn-André%20Oliveira-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="mailto:furianomal@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail"/></a>
 
----
+</div>---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FFFF&height=100&section=footer" />
-</p>
+<div align="center">Evolução contínua. Código organizado. Soluções reais.
 
-<p align="center">
-  <strong>Construindo soluções através da tecnologia, uma linha de código por vez.</strong>
-</p>
+</div>
